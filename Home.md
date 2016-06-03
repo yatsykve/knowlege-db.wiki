@@ -1,1 +1,6 @@
-Welcome to the knowlege-db wiki!
+##Welcome to the knowlege-db wiki!
+
+## Plain knowlege
+
+
+1. [[DBs]]
