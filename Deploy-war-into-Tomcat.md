@@ -24,7 +24,8 @@
     <role rolename="manager-gui" />
     <role rolename="manager-script" />
     <role rolename="admin-gui" />
-    <user username="tomcat" password="tomcatuser" roles="tomcat,manager-gui,admin-gui,manager-script" />
+    <user username="tomcat" password="tomcatuser" 
+          roles="tomcat,manager-gui,admin-gui,manager-script" />
     ```
 
 1. You can deploy the war by running the following maven goals:
