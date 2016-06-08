@@ -1,3 +1,3 @@
 ## Spock
 
-1. [Good link](http://jakubdziworski.github.io/java/groovy/spock/2016/05/14/spock-cheatsheet.html)
+1. [Spock cheatsheet](http://jakubdziworski.github.io/java/groovy/spock/2016/05/14/spock-cheatsheet.html)
