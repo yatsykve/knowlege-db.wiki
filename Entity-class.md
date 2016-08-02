@@ -37,6 +37,8 @@ You can create an entity listener, and add [@EntityListeners][3] annotation to y
     }
     ```
 
+    [Example](http://www.concretepage.com/java/jpa/jpa-entitylisteners-example-with-callbacks-prepersist-postpersist-postload-preupdate-postupdate-preremove-postremove)
+
   [1]: https://docs.oracle.com/javaee/7/api/javax/persistence/PrePersist.html
   [2]: https://docs.oracle.com/javaee/7/api/javax/persistence/PreUpdate.html
   [3]: https://docs.oracle.com/javaee/7/api/javax/persistence/EntityListeners.html
