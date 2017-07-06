@@ -30,7 +30,7 @@
     }  
     ```  
   
-1. Exception expectation  
+1. Exception expectation (not relevant for JUnit5)  
 If you can use JUnit 4.7, you can use the ExpectedException Rule.  
     
     ```java
