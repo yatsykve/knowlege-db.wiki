@@ -10,7 +10,8 @@ or
 https://www.digitalocean.com/community/tutorials/apache-ubuntu-14-04-lts-ru
 
 configure custom dir for VH:  
-https://askubuntu.com/questions/617190/how-to-setup-apache2-virtualhosts-on-your-home-directory-on-ubuntu-14-04
+https://askubuntu.com/questions/617190/how-to-setup-apache2-virtualhosts-on-your-home-directory-on-ubuntu-14-04  
+to allow override using `.thaccess` https://stackoverflow.com/questions/4111682/why-doesnt-htaccess-have-any-effect  
 
 remove VH:  
 ```
